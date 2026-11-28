@@ -1120,8 +1120,7 @@ html[lang="ru"] .customBadgeDescription [lang="en"] {display:none!important}
 
 #holdersMore{display:block;margin:16px auto 0;min-height:44px;max-width:100%;padding:10px 18px;border:1px solid #567296;border-radius:10px;background:#132447;color:#eff8ff;cursor:pointer;font:inherit}
 #holdersMore[hidden]{display:none!important}
-#syncDetail,#sectionStatus{overflow-wrap:anywhere}
-#sectionStatus{margin-top:8px;font-size:14px}#sectionStatus summary{cursor:pointer;min-height:32px}#sectionStatus p{margin:6px 0}
+#syncDetail{overflow-wrap:anywhere}
 
 :root{--project-flag:url("data:image/webp;base64,UklGRiAFAABXRUJQVlA4IBQFAAAQGgCdASpkAGQAPlEij0UjoiEUST44OAUEtIALarZl/h+f78A+1223eRz67/iPyk5AeAF+M/zb/L/kB/Lf2H40wAH04/13g1ai/fXylfJg8KDxz2BP5D/T/+J6e/056RfpT0XP+R2HzXUsSXiVnj3ogkijI2osljawtOwpxeFRUQnzVQAe94r83w4wc90xZlAZfjkHE8CxDSqDoPHjVmZIjnhB/475+Ld3JZajSyIdxQn7rNfbsMcfB6//2S90rRgpK1numkzfbX/zSREBgr1oDHGBZhujb3AAAP7/4NO6bRMiV8mYhRG2KGYYYWdyaGscuWTcIrKNewgNngsenI6wtjn69O/P5GeSUk5uYmvE18v65glOCmm0Ll+n1cwOyq4zOKEZgFKGescPnWjDBgme4A7+7PhNz/29tl8/RgUdjcHAZ32hrargM2Hpg/ZRXyZ2hdXOprkWnZNO4tMJWIxIWDVivElkWzmesC6UtZVm6m9vbilbtEOix2YdQ52b9f8U1gGF3kHppgP4WKSH/xMPpEVSu3/FzO6+fAcqaSj3vCvhAGETFWkZ2ik2T7ipwx4up/+ME3Pk9oEDEvl7G9ydg+DrRtzPM65Haaj2benD+ywDuzS8a+4vPrT//zKdP/L/pClF/WajTAiKpxxycLrCfo9+D5xPXxuktq2d50mhk5S+Jc/HCdx2ny8qg0GFDz8Rj8gZL0LfMEHznhlKO9TO8x56oUnda5eKA/YdYY/j6IcQSc/4/AVK4xvKjTvxqvr9Ys5leuGvX6dwweC8DLB2OucyvyLxujHE/MPdVicl9afjXNfLQwkAcRnmgaAKSpEHowgW8ll2FeC3GGfMm8pwb7uNMWxqinH9YYwUYpofWRG15ux5zuHlkpFwE9Z3vq3pf9rFftFgyBQRgHwcwQpg/Z8FvALdJfvKzxC+yTide5tyi+D0XnEBxSIZNoPbx5oU/CRY/t++/4uYzcIbb7/6XIv4HzNdrGHkUj66zvt3FiBf/v15GhqPoXtDknTxqy29/y5Xh1xOkfYWehcvdR+wkLTRwgE04mMAWMBftZvrub/sDASOUZbmvmIOOf4RYRiSshxcTgJr9G1GiMUM6wzcieHTaSdWw3dnfKMaw7lQb6Hng1quBuQ0hXlfzSV4xSJFbYgG/VmOfix6ogW1oujWu6411ayNGP0nRescRYlN7svWn84O8HvAMrT/qg16ecBLfKeR5Dt8RvsvPbWUdS3suAYaLA1Am8+mDfZmahOZC0Oio2Kusz+j0tlOL1ber7BhRLcxgLMd7xC8B116eAw/EZoKBL0iGXeGVsW9yDzQj8boQTMr70BdIsOowGI5siyh/9UYcXhEowLB2p1ebU14IaDKpN+M6/kQ5wAzfVrVu37LcCeWLQD8V4cMhUjxYjYd9XIbMkId838hJsuiooxrc3H6KC3hFZGZ1ytF5wMYXojfVsIRSWolV7K8uGR5R5AcfSnet4k04Wbm/rPPs9dqeYN+xGcmGyLFtLvanDFH6KYf1yw3wuFTcikVvCyJ+RCmUOPnu5YMLvAzZt/zBur//GpB5pfUjuwk1gJhs3PRsuXhRGZ29Dfo2npYtTKLVWu7MGORmICIP/k2BkRCepBeCo40WNtTik7BrJdnn4nqiqhGT80oZSOoTzZ8aAbo+9Rti2Y0yRPHh2eVi/CUTipQ0hhkjaZwOa97iLcOs2+JRNbYj2fyE5DrOV5hWE8waUwAAAAA")}
 </style>
@@ -1132,7 +1131,7 @@ html[lang="ru"] .customBadgeDescription [lang="en"] {display:none!important}
 <div class="langs" aria-label="Language"><button id="ru" lang="ru">RU</button><button id="en" lang="en">EN</button></div>
 </div></header>
 <main class="wrap"><section class="hero"><div class="herotext"><div class="eyebrow heroChain"><span class="brandInline" data-brand="ton">TON BLOCKCHAIN</span></div><h1>BUILD <em>Observatory</em></h1><p data-t="intro"></p><div class="introLinks"><a href="#market" data-t="toMarket"></a><a href="https://t.me/builders" target="_blank" rel="noopener noreferrer" data-t="projectChannel">Канал проекта</a></div></div><div class="heroArt" role="img" aria-label="BUILD"></div></section>
-<section class="syncBar" aria-label="Data updates"><div><p id="syncStatus" role="status" aria-live="polite"></p><small id="syncDetail"></small><details id="sectionStatus"><summary id="sectionStatusTitle"></summary><div id="sectionStatusRows"></div></details></div><button id="refreshData" type="button"></button></section>
+<section class="syncBar" aria-label="Data updates"><div><p id="syncStatus" role="status" aria-live="polite"></p><small id="syncDetail"></small></div><button id="refreshData" type="button"></button></section>
 <section class="panel graph" id="market"><div class="graphTop"><div><div class="eyebrow marketChain"><span class="brandInline" data-brand="ston">STON.fi</span><span>/</span><span class="brandInline" data-brand="project">BUILD</span> · <span class="brandInline" data-brand="ton">TON</span></div><h2 data-t="price"></h2><div class="capHeadline"><div id="lastPrice" class="price">—</div><span id="capChange" class="capChange"></span></div><p id="capPeriod" class="note"></p></div><div class="graphControls"><div id="currency" class="tabs" role="group"></div><div id="periods" class="tabs" role="group"></div></div></div>
 <div class="chartCaption"><span class="lineKey"></span><span id="chartUnit"></span><span class="sep">·</span><span data-t="burnKey"></span></div>
 <div id="plot"></div><section class="volumeBlock" aria-labelledby="volumeTitle"><div class="volumeHeading"><strong id="volumeTitle" data-t="volumeTitle"></strong><div class="volumeKeys"><span id="volumeBuys"></span><span id="volumeSells"></span></div></div><div id="tradeVolume"></div><small id="volumeEmpty" class="note" data-t="volumeEmpty"></small></section><div class="capRange"><span id="capLow"></span><span id="capHigh"></span></div></section>
@@ -2380,12 +2379,6 @@ function renderSyncStatus(){
  let detail=loading||failed?fresh:minutes>=60?(ru?'Данные обновляются с задержкой.':'Data refresh is delayed.'):(missingSections||(snapshot.errors||[]).length>0)?(ru?'Некоторые разделы пока не проиндексированы.':'Some sections have not been indexed yet.'):(ru?'Автопроверка каждые 5 минут':'Checks every 5 minutes');
  if(failed) detail+=' · '+(ru?'Показана сохранённая копия. Повторим проверку автоматически.':'Showing the saved copy. We will retry automatically.');
  if(syncState.checkedAt&&!loading&&!failed) detail+=' · '+(ru?'Проверено в ':'Checked at ')+new Date(syncState.checkedAt).toLocaleTimeString(lang,{hour:'2-digit',minute:'2-digit'});
- const labels=ru?{holders:"Холдеры",trades:"Операции / график",burns:"Сжигания",pools:"Пулы",domains:"Домены"}:{holders:"Holders",trades:"Trades / chart",burns:"Burns",pools:"Pools",domains:"Domains"};
- $('sectionStatusTitle').textContent=ru?'Актуальность разделов':'Section freshness';
- $('sectionStatusRows').replaceChildren(...Object.entries(labels).map(([key,label])=>{
-   const part=snapshot[key],unavailable=(snapshot.errors||[]).includes(key);
-   return el('p',label+': '+(part?.asOf?stamp(part.asOf):(ru?'нет данных':'unavailable'))+(unavailable?(ru?' (ошибка обновления)':' (refresh failed)'):''));
- }));
  $('syncDetail').textContent=detail;
  $('syncStatus').title=asOf?stamp(asOf):'';
  $('refreshData').textContent=loading?(ru?'Загрузка…':'Loading…'):(ru?'Обновить':'Refresh');
